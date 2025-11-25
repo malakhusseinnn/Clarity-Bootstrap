@@ -768,6 +768,9 @@ footer{
 }
 
 @media (max-width:740px) {
+    .w-sm-95{
+        width: 95% !important;
+    }
     .home .contt .inner{
         min-height: 500px;
     }
@@ -777,11 +780,47 @@ footer{
 }
 
 @media (max-width:580px) {
+    .home h1{
+        font-size: 3.2rem;
+    }
     .home .contt .inner{
         min-height: 400px;
         margin: 0 auto;
-
+    } 
+    .contact-us h2 , .testimonials h2 , .FQA h2 , .technology h2 , .our-service h2{
+         font-size: 2.5rem;
     }
-    
+    .technology .cardd .title{
+       flex-wrap: wrap;
+    }
+    .technology .row{
+        width: 95% !important;
+    }
+    .home .contt{
+        margin: 3rem auto;
+    }
+    .home .btn1 p, .home .btn2 p{
+        font-size: 0.8rem !important;
+    }
+    .home .btn1 i, .home .btn2 i{
+       font-size: 0.8rem !important;
+    }
+    .contact-us button{
+        font-size: 0.9rem !important;
+    }
+    .testimonials .upper > p{
+        font-size: 1rem !important;
+    }
+    .testimonials .carousel-item{
+        padding: 2rem 1rem !important;
+    }
+    .testimonials .upper > div{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .testimonials .upper + div{
+        flex-direction: column;
+        gap: 20px;
+    }
 }
 
